@@ -1,0 +1,1064 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/digitaltechnologies/ontologies/2026/3/untitled-ontology-6"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/digitaltechnologies/ontologies/2026/3/untitled-ontology-6">
+    <Prefix name="" IRI="http://www.semanticweb.org/digitaltechnologies/ontologies/2026/3/untitled-ontology-6/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="foaf" IRI="http://xmlns.com/foaf/0.1/"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Annotation>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/"/>
+        <Literal>https://creativecommons.org/licenses/by/4.0/</Literal>
+    </Annotation>
+    <Declaration>
+        <Class IRI="http://schema.org/MonetaryAmount"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="http://schema.org/MonetaryGrant"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AngelInvester"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CoFounder"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ConvertibleNote"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EarlyRound"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EarlyStageStartup"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EquityInvestment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Founder"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#FundingRound"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GrowthRound"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GrowthStageStartup"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Investment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Investor"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LateRound"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LateStageStartup"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SAFEInvestment"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SoloFounder"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Startup"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#VentureCapitalist"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="foaf:Organization"/>
+    </Declaration>
+    <Declaration>
+        <Class abbreviatedIRI="foaf:Person"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#belongsToRound"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#coFoundedWith"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#foundedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#founds"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasFundingRound"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#hasInvestment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#investsIn"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#makesInvestment"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#managedBy"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#participatesInRound"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/description"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/endDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/foundingDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/givenName"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/numberOfEmployees"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/price"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/startDate"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="http://schema.org/url"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#amountRaised"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#equityPercentage"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasExperienceYears"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasIndustry"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#hasValuation"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#investmentType"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#roundStage"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI="foaf:email"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#angelInvestor_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#coFounder_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#coFounder_2"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#convertibleNote_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#earlyRound_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#equityInvestment_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#growthRound_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#lateRound_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#safeInvestment_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#soloFounder_1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ventureCapitalist_1"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="http://purl.org/dc/terms/"/>
+    </Declaration>
+    <SubClassOf>
+        <Class IRI="#AngelInvester"/>
+        <Class IRI="#Investor"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CoFounder"/>
+        <Class IRI="#Founder"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ConvertibleNote"/>
+        <Class IRI="#Investment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EarlyRound"/>
+        <Class IRI="#FundingRound"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EarlyStageStartup"/>
+        <Class IRI="#Startup"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#EquityInvestment"/>
+        <Class IRI="#Investment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Founder"/>
+        <Class abbreviatedIRI="foaf:Person"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#FundingRound"/>
+        <Class IRI="http://schema.org/MonetaryGrant"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GrowthRound"/>
+        <Class IRI="#FundingRound"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#GrowthStageStartup"/>
+        <Class IRI="#Startup"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Investment"/>
+        <Class IRI="http://schema.org/MonetaryAmount"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Investor"/>
+        <Class abbreviatedIRI="foaf:Organization"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LateRound"/>
+        <Class IRI="#FundingRound"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LateStageStartup"/>
+        <Class IRI="#Startup"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SAFEInvestment"/>
+        <Class IRI="#Investment"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SoloFounder"/>
+        <Class IRI="#Founder"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Startup"/>
+        <Class abbreviatedIRI="foaf:Organization"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#VentureCapitalist"/>
+        <Class IRI="#Investor"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#AngelInvester"/>
+        <Class IRI="#VentureCapitalist"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#AngelInvester"/>
+        <NamedIndividual IRI="#angelInvestor_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#CoFounder"/>
+        <NamedIndividual IRI="#coFounder_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#CoFounder"/>
+        <NamedIndividual IRI="#coFounder_2"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ConvertibleNote"/>
+        <NamedIndividual IRI="#convertibleNote_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#EarlyRound"/>
+        <NamedIndividual IRI="#earlyRound_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#EarlyStageStartup"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#EquityInvestment"/>
+        <NamedIndividual IRI="#equityInvestment_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#GrowthRound"/>
+        <NamedIndividual IRI="#growthRound_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#GrowthStageStartup"/>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#LateRound"/>
+        <NamedIndividual IRI="#lateRound_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#LateStageStartup"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#SAFEInvestment"/>
+        <NamedIndividual IRI="#safeInvestment_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#SoloFounder"/>
+        <NamedIndividual IRI="#soloFounder_1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#VentureCapitalist"/>
+        <NamedIndividual IRI="#ventureCapitalist_1"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#investsIn"/>
+        <NamedIndividual IRI="#angelInvestor_1"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#makesInvestment"/>
+        <NamedIndividual IRI="#angelInvestor_1"/>
+        <NamedIndividual IRI="#equityInvestment_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#participatesInRound"/>
+        <NamedIndividual IRI="#angelInvestor_1"/>
+        <NamedIndividual IRI="#earlyRound_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#coFoundedWith"/>
+        <NamedIndividual IRI="#coFounder_1"/>
+        <NamedIndividual IRI="#coFounder_2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#founds"/>
+        <NamedIndividual IRI="#coFounder_1"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#coFoundedWith"/>
+        <NamedIndividual IRI="#coFounder_2"/>
+        <NamedIndividual IRI="#coFounder_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#founds"/>
+        <NamedIndividual IRI="#coFounder_2"/>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#belongsToRound"/>
+        <NamedIndividual IRI="#convertibleNote_1"/>
+        <NamedIndividual IRI="#growthRound_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasInvestment"/>
+        <NamedIndividual IRI="#earlyRound_1"/>
+        <NamedIndividual IRI="#equityInvestment_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#foundedBy"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+        <NamedIndividual IRI="#coFounder_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFundingRound"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+        <NamedIndividual IRI="#earlyRound_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#managedBy"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+        <NamedIndividual IRI="#angelInvestor_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#belongsToRound"/>
+        <NamedIndividual IRI="#equityInvestment_1"/>
+        <NamedIndividual IRI="#earlyRound_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasInvestment"/>
+        <NamedIndividual IRI="#growthRound_1"/>
+        <NamedIndividual IRI="#convertibleNote_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#foundedBy"/>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+        <NamedIndividual IRI="#coFounder_2"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFundingRound"/>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+        <NamedIndividual IRI="#growthRound_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasInvestment"/>
+        <NamedIndividual IRI="#lateRound_1"/>
+        <NamedIndividual IRI="#safeInvestment_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#foundedBy"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+        <NamedIndividual IRI="#soloFounder_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#hasFundingRound"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+        <NamedIndividual IRI="#lateRound_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#managedBy"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+        <NamedIndividual IRI="#ventureCapitalist_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#belongsToRound"/>
+        <NamedIndividual IRI="#safeInvestment_1"/>
+        <NamedIndividual IRI="#lateRound_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#founds"/>
+        <NamedIndividual IRI="#soloFounder_1"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#investsIn"/>
+        <NamedIndividual IRI="#ventureCapitalist_1"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#makesInvestment"/>
+        <NamedIndividual IRI="#ventureCapitalist_1"/>
+        <NamedIndividual IRI="#safeInvestment_1"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#participatesInRound"/>
+        <NamedIndividual IRI="#ventureCapitalist_1"/>
+        <NamedIndividual IRI="#lateRound_1"/>
+    </ObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#angelInvestor_1"/>
+        <Literal>An angel investor network funding early stage startups</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/foundingDate"/>
+        <NamedIndividual IRI="#angelInvestor_1"/>
+        <Literal>2015-03-10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:email"/>
+        <NamedIndividual IRI="#angelInvestor_1"/>
+        <Literal>contact@alphaangels.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+        <NamedIndividual IRI="#angelInvestor_1"/>
+        <Literal>Alpha Angels</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#coFounder_1"/>
+        <Literal>Co-founder of TechNova with expertise in product development</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/givenName"/>
+        <NamedIndividual IRI="#coFounder_1"/>
+        <Literal>Ali Khan</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasExperienceYears"/>
+        <NamedIndividual IRI="#coFounder_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:email"/>
+        <NamedIndividual IRI="#coFounder_1"/>
+        <Literal>ali.khan@technova.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#coFounder_2"/>
+        <Literal>Co-founder of TechNova with expertise in software engineering</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/givenName"/>
+        <NamedIndividual IRI="#coFounder_2"/>
+        <Literal>Omar Sheikh</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasExperienceYears"/>
+        <NamedIndividual IRI="#coFounder_2"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">6</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:email"/>
+        <NamedIndividual IRI="#coFounder_2"/>
+        <Literal>omar.sheikh@technova.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#convertibleNote_1"/>
+        <Literal>A convertible note investment in ScaleUp</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/price"/>
+        <NamedIndividual IRI="#convertibleNote_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">250000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#equityPercentage"/>
+        <NamedIndividual IRI="#convertibleNote_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5.0</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#investmentType"/>
+        <NamedIndividual IRI="#convertibleNote_1"/>
+        <Literal>Convertible Note</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/endDate"/>
+        <NamedIndividual IRI="#earlyRound_1"/>
+        <Literal>2021-09-30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/startDate"/>
+        <NamedIndividual IRI="#earlyRound_1"/>
+        <Literal>2021-04-01</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#amountRaised"/>
+        <NamedIndividual IRI="#earlyRound_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">500000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roundStage"/>
+        <NamedIndividual IRI="#earlyRound_1"/>
+        <Literal>Seed</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+        <NamedIndividual IRI="#earlyRound_1"/>
+        <Literal>Seed Round</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+        <Literal>A FinTech startup focused on digital payments</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/foundingDate"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+        <Literal>2021-03-15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/numberOfEmployees"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">50</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/url"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+        <Literal>https://technova.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasIndustry"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+        <Literal>FinTech</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasValuation"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">5000000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+        <NamedIndividual IRI="#earlyStageStartup_1"/>
+        <Literal>TechNova</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#equityInvestment_1"/>
+        <Literal>An equity investment in TechNova for 10.5% stake</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/price"/>
+        <NamedIndividual IRI="#equityInvestment_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">500000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#equityPercentage"/>
+        <NamedIndividual IRI="#equityInvestment_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">10.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#investmentType"/>
+        <NamedIndividual IRI="#equityInvestment_1"/>
+        <Literal>Equity</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/endDate"/>
+        <NamedIndividual IRI="#growthRound_1"/>
+        <Literal>2019-06-30</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/startDate"/>
+        <NamedIndividual IRI="#growthRound_1"/>
+        <Literal>2019-01-15</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#amountRaised"/>
+        <NamedIndividual IRI="#growthRound_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">25000000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roundStage"/>
+        <NamedIndividual IRI="#growthRound_1"/>
+        <Literal>Series A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+        <NamedIndividual IRI="#growthRound_1"/>
+        <Literal>Series A</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+        <Literal>An e-commerce platform in growth stage</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/foundingDate"/>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+        <Literal>2018-06-10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/numberOfEmployees"/>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">200</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/url"/>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+        <Literal>https://scaleup.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasIndustry"/>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+        <Literal>E-Commerce</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasValuation"/>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">25000000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+        <NamedIndividual IRI="#growthStageStartup_1"/>
+        <Literal>ScaleUp</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/endDate"/>
+        <NamedIndividual IRI="#lateRound_1"/>
+        <Literal>2015-09-10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/startDate"/>
+        <NamedIndividual IRI="#lateRound_1"/>
+        <Literal>2015-03-10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#amountRaised"/>
+        <NamedIndividual IRI="#lateRound_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">150000000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#roundStage"/>
+        <NamedIndividual IRI="#lateRound_1"/>
+        <Literal>Series C</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+        <NamedIndividual IRI="#lateRound_1"/>
+        <Literal>Series C</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+        <Literal>A late stage healthcare technology company</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/foundingDate"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+        <Literal>2014-01-20</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/numberOfEmployees"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">1500</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/url"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+        <Literal>https://megacorp.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasIndustry"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+        <Literal>Healthcare</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasValuation"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">150000000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+        <NamedIndividual IRI="#lateStageStartup_1"/>
+        <Literal>MegaCorp</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#safeInvestment_1"/>
+        <Literal>A SAFE investment in MegaCorp with no interest rate</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/price"/>
+        <NamedIndividual IRI="#safeInvestment_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">150000</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#equityPercentage"/>
+        <NamedIndividual IRI="#safeInvestment_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">3.5</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#investmentType"/>
+        <NamedIndividual IRI="#safeInvestment_1"/>
+        <Literal>SAFE</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#soloFounder_1"/>
+        <Literal datatypeIRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">Solo founder of MegaCorp with background in healthcare technology</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#hasExperienceYears"/>
+        <NamedIndividual IRI="#soloFounder_1"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">8</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:email"/>
+        <NamedIndividual IRI="#soloFounder_1"/>
+        <Literal datatypeIRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#langString">sara.ahmed@megacorp.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+        <NamedIndividual IRI="#soloFounder_1"/>
+        <Literal>Sara Ahmed</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/description"/>
+        <NamedIndividual IRI="#ventureCapitalist_1"/>
+        <Literal>A venture capital firm investing in high growth startups</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="http://schema.org/foundingDate"/>
+        <NamedIndividual IRI="#ventureCapitalist_1"/>
+        <Literal>2010-07-22</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:email"/>
+        <NamedIndividual IRI="#ventureCapitalist_1"/>
+        <Literal>info@sequoiaventures.com</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+        <NamedIndividual IRI="#ventureCapitalist_1"/>
+        <Literal>Sequoia Venturesv</Literal>
+    </DataPropertyAssertion>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#belongsToRound"/>
+        <ObjectProperty IRI="#hasInvestment"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#foundedBy"/>
+        <ObjectProperty IRI="#founds"/>
+    </InverseObjectProperties>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="#coFoundedWith"/>
+    </SymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#foundedBy"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#hasFundingRound"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#investsIn"/>
+    </AsymmetricObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#belongsToRound"/>
+        <Class IRI="#Investment"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#coFoundedWith"/>
+        <Class IRI="#CoFounder"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#foundedBy"/>
+        <Class IRI="#Startup"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#founds"/>
+        <Class IRI="#Founder"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasFundingRound"/>
+        <Class IRI="#Startup"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#hasInvestment"/>
+        <Class IRI="#FundingRound"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#investsIn"/>
+        <Class IRI="#Investor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#makesInvestment"/>
+        <Class IRI="#Investor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#managedBy"/>
+        <Class IRI="#Startup"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#participatesInRound"/>
+        <Class IRI="#Investor"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#belongsToRound"/>
+        <Class IRI="#FundingRound"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#coFoundedWith"/>
+        <Class IRI="#CoFounder"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#foundedBy"/>
+        <Class IRI="#Founder"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#founds"/>
+        <Class IRI="#Startup"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasFundingRound"/>
+        <Class IRI="#FundingRound"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#hasInvestment"/>
+        <Class IRI="#Investment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#investsIn"/>
+        <Class IRI="#Startup"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#makesInvestment"/>
+        <Class IRI="#Investment"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#managedBy"/>
+        <Class IRI="#Founder"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#participatesInRound"/>
+        <Class IRI="#FundingRound"/>
+    </ObjectPropertyRange>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/description"/>
+        <ObjectUnionOf>
+            <Class IRI="#Founder"/>
+            <Class IRI="#Investment"/>
+            <Class IRI="#Investor"/>
+            <Class IRI="#Startup"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/endDate"/>
+        <Class IRI="#FundingRound"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/foundingDate"/>
+        <ObjectUnionOf>
+            <Class IRI="#Investor"/>
+            <Class IRI="#Startup"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/givenName"/>
+        <Class IRI="#Founder"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/numberOfEmployees"/>
+        <Class IRI="#Startup"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/price"/>
+        <Class IRI="#Investment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/startDate"/>
+        <Class IRI="#FundingRound"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="http://schema.org/url"/>
+        <Class IRI="#Startup"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#amountRaised"/>
+        <Class IRI="#FundingRound"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#equityPercentage"/>
+        <Class IRI="#Investment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasExperienceYears"/>
+        <Class IRI="#Founder"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasIndustry"/>
+        <Class IRI="#Startup"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#hasValuation"/>
+        <Class IRI="#Startup"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#investmentType"/>
+        <Class IRI="#Investment"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#roundStage"/>
+        <Class IRI="#FundingRound"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI="foaf:email"/>
+        <ObjectUnionOf>
+            <Class IRI="#Founder"/>
+            <Class IRI="#Investor"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+        <ObjectUnionOf>
+            <Class IRI="#Investor"/>
+            <Class IRI="#Startup"/>
+        </ObjectUnionOf>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/description"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/endDate"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/foundingDate"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/givenName"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/numberOfEmployees"/>
+        <Datatype abbreviatedIRI="xsd:positiveInteger"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/price"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/startDate"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="http://schema.org/url"/>
+        <Datatype abbreviatedIRI="xsd:anyURI"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#amountRaised"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#equityPercentage"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasExperienceYears"/>
+        <Datatype abbreviatedIRI="xsd:int"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasIndustry"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#hasValuation"/>
+        <Datatype abbreviatedIRI="xsd:decimal"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#investmentType"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#roundStage"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI="foaf:email"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty abbreviatedIRI="foaf:name"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
